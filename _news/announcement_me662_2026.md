@@ -12,7 +12,7 @@ IIT Bombay. It was a pleasure teaching this batch.
 
 <div class="text-center">
   <img
-    src="{{ '/assets/img/teaching/ME662_Autumn2026.jpg' | relative_url }}"
+    src="{{ '/assets/img/ME662_Autumn2026.jpg' | relative_url }}"
     class="img-fluid rounded"
     alt="ME 662 class photograph, Autumn 2026"
     loading="lazy">
