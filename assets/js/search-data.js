@@ -56,7 +56,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_5.html";
-            },},{id: "news-completion-of-me-662-autumn-2026",
+            },},{id: "news-dr-akanksha-thakur-joins-as-an-institute-postdoctoral-fellow-ipdf-welcome-to-the-group",
+          title: 'Dr. Akanksha Thakur joins as an Institute Postdoctoral Fellow (IPDF). Welcome to the...',
+          description: "",
+          section: "News",},{id: "news-completion-of-me-662-autumn-2026",
           title: 'Completion of ME 662 – Autumn 2026',
           description: "",
           section: "News",handler: () => {
