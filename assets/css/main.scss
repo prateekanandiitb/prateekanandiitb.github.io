@@ -256,3 +256,9 @@ $max-content-width: {{ site.max_width }};
   margin-top: 15px;
   margin-bottom: 15px;
 }
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
