@@ -56,6 +56,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_5.html";
+            },},{id: "news-completion-of-me-662-autumn-2026",
+          title: 'Completion of ME 662 – Autumn 2026',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_me662_2026.html";
             },},{id: "projects-particle-migration-in-channel-flows",
           title: 'Particle migration in channel flows',
           description: "",
