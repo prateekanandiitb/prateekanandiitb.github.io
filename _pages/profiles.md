@@ -81,6 +81,7 @@ nav_order: 1
         <i class="fas fa-globe"></i>
       </a>
     </div>
+  </div>
 </div>
 
 <div class="member-item">
@@ -103,6 +104,7 @@ nav_order: 1
         <i class="fas fa-globe"></i>
       </a>
     </div>
+  </div>
 </div>
 
   
