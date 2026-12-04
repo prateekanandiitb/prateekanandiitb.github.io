@@ -164,10 +164,14 @@ $max-content-width: {{ site.max_width }};
 
 /* Photo */
 .member-photo img {
-  width: 90px;
-  height: 90px;
+  width: 120px;
+  height: 120px;
   object-fit: cover;
   border-radius: 6px;
+}
+
+.member-photo {
+  flex-shrink: 0;
 }
 
 /* Text */
