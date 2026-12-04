@@ -16,7 +16,7 @@ nav_order: 1
 
 <div class="internal-resources">
   <div class="internal-resources-title">
-    Internal Resources
+    Resources
   </div>
 
   <div class="internal-resources-links">
