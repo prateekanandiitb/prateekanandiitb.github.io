@@ -270,7 +270,11 @@ $max-content-width: {{ site.max_width }};
   border: 1px solid var(--global-divider-color, #e5e7eb);
   border-radius: 10px;
   padding: 15px 20px;
-  margin-bottom: 25px;
+  width: 85%;
+  max-width: 700px;
+  box-sizing: border-box;
+  margin: 0 auto 30px;
+  text-align: center;
 }
 
 .internal-resources-title {
@@ -283,7 +287,9 @@ $max-content-width: {{ site.max_width }};
 .internal-resources-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 30px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 25px;
 }
 
 .internal-resources-links a {
@@ -298,4 +304,10 @@ $max-content-width: {{ site.max_width }};
 
 .internal-resources-links i {
   margin-right: 5px;
+}
+
+@media (max-width: 768px) {
+  .internal-resources {
+    width: 100%;
+  }
 }
