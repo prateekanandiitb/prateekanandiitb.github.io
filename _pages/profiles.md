@@ -20,7 +20,7 @@ nav_order: 1
   </div>
 
   <div class="internal-resources-links">
-    <a href="https://forms.gle/3r2MstJDrzwEXCYw5" target="_blank" rel="noopener noreferrer">
+    <a href="https://forms.gle/NeJZSnLa5YZz69Ad8" target="_blank" rel="noopener noreferrer">
       <i class="fas fa-user-plus"></i> New Member Onboarding
     </a>
 
