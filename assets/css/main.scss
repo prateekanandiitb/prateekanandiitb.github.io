@@ -270,8 +270,8 @@ $max-content-width: {{ site.max_width }};
 /* Internal Resources */
 
 .internal-resources {
-  background: var(--global-card-bg-color, #f8fafc);
-  border: 1px solid var(--global-divider-color, #e5e7eb);
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
   border-radius: 10px;
   padding: 15px 20px;
   width: 85%;
@@ -282,7 +282,7 @@ $max-content-width: {{ site.max_width }};
 }
 
 .internal-resources-title {
-  color: #b509ac;
+  color: #334155;
   font-size: 1.1rem;
   font-weight: 700;
   margin-bottom: 10px;
@@ -297,13 +297,13 @@ $max-content-width: {{ site.max_width }};
 }
 
 .internal-resources-links a {
-  color: #b509ac;
+  color: #2563a6;
   font-size: 0.9rem;
   font-weight: 500;
 }
 
 .internal-resources-links a:hover {
-  color: #7a0674;
+  color: #16324f;
 }
 
 .internal-resources-links i {
@@ -313,5 +313,23 @@ $max-content-width: {{ site.max_width }};
 @media (max-width: 768px) {
   .internal-resources {
     width: 100%;
+  }
+}
+html[data-theme="dark"] {
+  .internal-resources {
+    background: #1e293b;
+    border-color: #475569;
+  }
+
+  .internal-resources-title {
+    color: #e2e8f0;
+  }
+
+  .internal-resources-links a {
+    color: #93c5fd;
+  }
+
+  .internal-resources-links a:hover {
+    color: #bfdbfe;
   }
 }
