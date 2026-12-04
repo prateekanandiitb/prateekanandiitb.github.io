@@ -14,6 +14,22 @@ nav_order: 1
  #   image_circular: false # crops the image to make it circular
 ---
 
+<div class="internal-resources">
+  <div class="internal-resources-title">
+    Internal Resources
+  </div>
+
+  <div class="internal-resources-links">
+    <a href="https://forms.gle/3r2MstJDrzwEXCYw5" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-user-plus"></i> New Member Onboarding
+    </a>
+
+    <a href="https://forms.gle/KHGkb8Kv48ga3vfP8" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-file-alt"></i> Thesis / Final Report Submission
+    </a>
+  </div>
+</div>
+
 ## <span class="pi-heading">Principal Investigator</span>
 
 <div class="pi-card">
@@ -92,24 +108,4 @@ nav_order: 1
   
 </div>
 </div>
-</div>
-
-<h2 class="students-heading">Internal Resources</h2>
-
-<div class="members-card">
-  <p>Forms and administrative resources for group members.</p>
-
-  <div class="member-links">
-    <a href="https://forms.gle/3r2MstJDrzwEXCYw5" target="_blank" rel="noopener noreferrer">
-      <i class="fas fa-user-plus"></i> New Member Onboarding
-    </a>
-  </div>
-
-  <hr>
-
-  <div class="member-links">
-    <a href="https://forms.gle/KHGkb8Kv48ga3vfP8" target="_blank" rel="noopener noreferrer">
-      <i class="fas fa-file-alt"></i> Thesis / Final Report Submission
-    </a>
-  </div>
 </div>
