@@ -24,7 +24,7 @@ nav_order: 1
       <i class="fas fa-user-plus"></i> New Member Onboarding
     </a>
 
-    <a href="https://forms.gle/KHGkb8Kv48ga3vfP8" target="_blank" rel="noopener noreferrer">
+    <a href="https://forms.gle/pVNpiWbj13KivyFt8" target="_blank" rel="noopener noreferrer">
       <i class="fas fa-file-alt"></i> Thesis / Final Report Submission
     </a>
   </div>
