@@ -93,3 +93,23 @@ nav_order: 1
 </div>
 </div>
 </div>
+
+<h2 class="students-heading">Internal Resources</h2>
+
+<div class="members-card">
+  <p>Forms and administrative resources for group members.</p>
+
+  <div class="member-links">
+    <a href="https://forms.gle/3r2MstJDrzwEXCYw5" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-user-plus"></i> New Member Onboarding
+    </a>
+  </div>
+
+  <hr>
+
+  <div class="member-links">
+    <a href="https://forms.gle/KHGkb8Kv48ga3vfP8" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-file-alt"></i> Thesis / Final Report Submission
+    </a>
+  </div>
+</div>
