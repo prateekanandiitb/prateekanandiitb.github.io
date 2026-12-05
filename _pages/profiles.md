@@ -114,7 +114,7 @@ nav_order: 1
 <div class="members-grid">
   <div class="member-item">
     <div class="member-photo">
-      <img src="/assets/img/kunal_photo-KUNAL MAHALE.jpeg" alt="Student Name">
+      <img src="/assets/img/kunal_photo.jpeg" alt="Student Name">
     </div>
     <div class="member-info">
       <div class="member-name">Kunal Mahale</div>
