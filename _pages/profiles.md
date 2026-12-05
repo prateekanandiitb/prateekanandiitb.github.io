@@ -106,6 +106,21 @@ nav_order: 1
     </div>
   </div>
 </div>
-  
 </div>
+</div>
+
+<div class="member-subheading">Project Staff</div>
+
+<div class="members-grid">
+  <div class="member-item">
+    <div class="member-photo">
+      <img src="/assets/img/kunal_photo-KUNAL MAHALE.jpeg" alt="Student Name">
+    </div>
+    <div class="member-info">
+      <div class="member-name">Kunal Mahale</div>
+      <div class="member-position">Project Staff</div>
+      <div class="member-email">kunalmahale2002@gmail.com</div>
+      <div class="member-research">Research: Dynamics of Triaxial Ellipsoids settling in turbulent flow</div>
+    </div>
+  </div>
 </div>
