@@ -60,7 +60,6 @@ nav_order: 1
 <div class="members-card">
 <div class="member-subheading"> Postdoctoral Fellows </div>
 <div class="members-grid-postdoc">
-  
 <div class="member-item">
   <div class="member-photo">
     <img src="/assets/img/susmita.jpg" alt="Dr. Susmita Samanta">
@@ -83,7 +82,6 @@ nav_order: 1
     </div>
   </div>
 </div>
-
 <div class="member-item">
   <div class="member-photo">
     <img src="/assets/img/Akanksha.jpeg" alt="Dr. Akanksha Thakur">
@@ -107,10 +105,7 @@ nav_order: 1
   </div>
 </div>
 </div>
-</div>
-
 <div class="member-subheading">Project Staff</div>
-
 <div class="members-grid">
   <div class="member-item">
     <div class="member-photo">
@@ -123,4 +118,5 @@ nav_order: 1
       <div class="member-research">Research: Dynamics of Triaxial Ellipsoids settling in turbulent flow</div>
     </div>
   </div>
+</div>
 </div>
